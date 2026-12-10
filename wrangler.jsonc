@@ -1,0 +1,8 @@
+{
+	"name": "grand-kampar-hotel",
+	"compatibility_date": "2026-12-08",
+	// Static Astro build only: no Worker code, Cloudflare serves dist/ as-is.
+	"assets": {
+		"directory": "./dist"
+	}
+}
